@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto y Soporte | TechZone</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="../hmtl/index.html" class="logo"><i class="fa-solid fa-microchip"></i> TECH<span>ZONE</span></a>
+            <nav class="main-nav">
+                <a href="../hmtl/index.html" class="nav-link">Inicio</a>
+                <a href="../hmtl/productos.html" class="nav-link">Productos</a>
+                <a href="../hmtl/armar-pc.html" class="nav-link">Arma tu PC</a>
+                <a href="../hmtl/contacto.html" class="nav-link active">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container catalog-layout" style="margin-top: 40px; gap: 40px;">
+        <div class="catalog-content">
+            <h2 class="section-title">Envíanos un Mensaje</h2>
+            <form style="display: flex; flex-direction: column; gap: 20px; background-color: var(--bg-surface); padding: 30px; border-radius: 12px; border: 1px solid var(--border-color);">
+                <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                    <div style="flex: 1; min-width: 200px;">
+                        <label style="font-size: 0.85rem; color: var(--text-secondary); display:block; margin-bottom: 5px;">Nombre Completo</label>
+                        <input type="text" style="width:100%; background: var(--bg-main); border: 1px solid var(--border-color); padding: 10px; border-radius: 6px; color: white; outline: none;">
+                    </div>
+                    <div style="flex: 1; min-width: 200px;">
+                        <label style="font-size: 0.85rem; color: var(--text-secondary); display:block; margin-bottom: 5px;">Correo Electrónico</label>
+                        <input type="email" style="width:100%; background: var(--bg-main); border: 1px solid var(--border-color); padding: 10px; border-radius: 6px; color: white; outline: none;">
+                    </div>
+                </div>
+                <div>
+                    <label style="font-size: 0.85rem; color: var(--text-secondary); display:block; margin-bottom: 5px;">Asunto</label>
+                    <input type="text" style="width:100%; background: var(--bg-main); border: 1px solid var(--border-color); padding: 10px; border-radius: 6px; color: white; outline: none;">
+                </div>
+                <div>
+                    <label style="font-size: 0.85rem; color: var(--text-secondary); display:block; margin-bottom: 5px;">Mensaje / Duda sobre tu Setup</label>
+                    <textarea rows="5" style="width:100%; background: var(--bg-main); border: 1px solid var(--border-color); padding: 10px; border-radius: 6px; color: white; outline: none; resize: none;"></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="border:none; cursor:pointer; font-size:1rem; align-self: flex-start;">Enviar Consulta</button>
+            </form>
+        </div>
+
+        <aside class="filters-sidebar" style="display: flex; flex-direction: column; gap: 25px;">
+            <div>
+                <h3 style="color: var(--accent-cyan); margin-bottom: 10px;"><i class="fa-solid fa-headset"></i> Atención Inmediata</h3>
+                <p style="font-size:0.9rem; color: var(--text-secondary);">¿Prefieres hablar directamente con un técnico para asesoría?</p>
+                <a href="https://wa.me/50222223333" class="btn-secondary" style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 15px; border-color: #22c55e; color: #22c55e;">
+                    <i class="fa-brands fa-whatsapp text-xl"></i> Escríbenos por WhatsApp
+                </a>
+            </div>
+            <div style="border-top: 1px solid var(--border-color); padding-top: 20px;">
+                <h4 style="color: white; margin-bottom: 10px;">Nuestras Oficinas</h4>
+                <p style="font-size:0.9rem; color: var(--text-secondary); margin-bottom: 10px;"><i class="fa-solid fa-location-dot text-cyan-400"></i> Centro Comercial San Lucas, Sacatepéquez.</p>
+                <p style="font-size:0.9rem; color: var(--text-secondary);"><i class="fa-solid fa-clock text-cyan-400"></i> Lunes a Sábado: 8:00 AM - 6:00 PM</p>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="main-footer" style="margin-top: 60px;">
+        <div class="container text-center" style="text-align: center; font-size: 0.8rem;">
+            &copy; 2026 TechZone. Todos los derechos reservados.
+        </div>
+    </footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

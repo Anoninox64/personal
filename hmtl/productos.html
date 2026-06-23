@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Hardware | TechZone</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="../hmtl/index.html" class="logo">
+                <i class="fa-solid fa-microchip"></i> TECH<span>ZONE</span>
+            </a>
+            <div class="search-box">
+                <input type="text" placeholder="Buscar laptops, componentes, PCs armadas...">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <nav class="main-nav">
+                <a href="../hmtl/index.html" class="nav-link">Inicio</a>
+                <a href="../hmtl/productos.html" class="nav-link active">Productos</a>
+                <a href="../hmtl/carrito.html" class="cart-btn">
+                    <i class="fa-solid fa-shopping-cart"></i>
+                    <span class="cart-badge">0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container catalog-layout">
+        
+        <aside class="filters-sidebar">
+            <div class="filter-box">
+                <h3><i class="fa-solid fa-sliders"></i> Filtros</h3>
+            </div>
+
+            <div class="filter-box">
+                <h4>Categorías</h4>
+                <ul class="filter-list">
+                    <li><label><input type="checkbox" checked> Laptops <span>(12)</span></label></li>
+                    <li><label><input type="checkbox"> PC Gaming <span>(8)</span></label></li>
+                    <li><label><input type="checkbox"> Componentes <span>(24)</span></label></li>
+                    <li><label><input type="checkbox"> Accesorios <span>(15)</span></label></li>
+                </ul>
+            </div>
+
+            <div class="filter-box">
+                <h4>Rango de Precio (Q)</h4>
+                <div class="price-range-inputs">
+                    <input type="number" placeholder="Min" min="0">
+                    <span>-</span>
+                    <input type="number" placeholder="Max" min="0">
+                </div>
+                <button class="btn-secondary btn-filter-apply">Aplicar</button>
+            </div>
+
+            <div class="filter-box">
+                <h4>Marcas Destacadas</h4>
+                <ul class="filter-list">
+                    <li><label><input type="checkbox"> ASUS</label></li>
+                    <li><label><input type="checkbox"> Intel</label></li>
+                    <li><label><input type="checkbox"> AMD</label></li>
+                    <li><label><input type="checkbox"> NVIDIA</label></li>
+                    <li><label><input type="checkbox"> Corsair</label></li>
+                </ul>
+            </div>
+        </aside>
+
+        <main class="catalog-content">
+            <div class="catalog-header">
+                <p class="results-count">Mostrando <strong>8 productos</strong> encontrados</p>
+                <div class="sort-box">
+                    <label for="sort">Ordenar por:</label>
+                    <select id="sort" class="sort-select">
+                        <option value="popular">Más buscados</option>
+                        <option value="price-asc">Precio: Menor a Mayor</option>
+                        <option value="price-desc">Precio: Mayor a Menor</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="products-grid">
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fa-solid fa-laptop"></i>
+                        <span class="badge-offer">Oferta</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Laptop</span>
+                        <a href="../hmtl/detalle-producto.html" class="product-title-link">
+                            <h3 class="product-title">Laptop Gamer Asus TUF</h3>
+                        </a>
+                        <p class="product-desc">Ryzen 7 / RTX 4050 / 512GB SSD</p>
+                        <div class="product-price-row">
+                            <div>
+                                <p class="old-price">Q9,200</p>
+                                <p class="current-price">Q8,499</p>
+                            </div>
+                            <button class="btn-cart-add"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fa-solid fa-computer"></i>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Desktop</span>
+                        <h3 class="product-title">PC Oficina Master</h3>
+                        <p class="product-desc">Core i3 / 8GB RAM / 480GB SSD</p>
+                        <div class="product-price-row">
+                            <p class="current-price">Q3,150</p>
+                            <button class="btn-cart-add"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fa-solid fa-laptop"></i>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Laptop</span>
+                        <h3 class="product-title">MacBook Air M2</h3>
+                        <p class="product-desc">Pantalla Retina 13.6" / 8GB / 256GB</p>
+                        <div class="product-price-row">
+                            <p class="current-price">Q10,800</p>
+                            <button class="btn-cart-add"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fa-solid fa-computer"></i>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Desktop</span>
+                        <h3 class="product-title">Estación de Trabajo Ryzen 9</h3>
+                        <p class="product-desc">32GB RAM / 2TB NVMe / RTX 4070Ti</p>
+                        <div class="product-price-row">
+                            <p class="current-price">Q18,200</p>
+                            <button class="btn-cart-add"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Componentes</span>
+                        <h3 class="product-title">Procesador Intel Core i7-14700K</h3>
+                        <p class="product-desc">Hasta 5.6 GHz / 20 Núcleos / Socket LGA1700</p>
+                        <div class="product-price-row">
+                            <p class="current-price">Q4,350</p>
+                            <button class="btn-cart-add"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fa-solid fa-hard-drive"></i>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Componentes</span>
+                        <h3 class="product-title">SSD Kingston NV2 1TB</h3>
+                        <p class="product-desc">PCIe 4.0 NVMe M.2 - Lectura 3500MB/s</p>
+                        <div class="product-price-row">
+                            <p class="current-price">Q675</p>
+                            <button class="btn-cart-add"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pagination">
+                <a href="#" class="page-link active">1</a>
+                <a href="#" class="page-link">2</a>
+                <a href="#" class="page-link">3</a>
+                <a href="#" class="page-link"><i class="fa-solid fa-angle-right"></i></a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h2><i class="fa-solid fa-microchip"></i> TECHZONE</h2>
+                <p>Expertos en hardware y computadoras a la medida en Guatemala.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Enlaces Útiles</h4>
+                <ul>
+                    <li><a href="#">Términos de Garantía</a></li>
+                    <li><a href="#">Métodos de Envío</a></li>
+                    <li><a href="#">Contacto / Soporte Técnico</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-info">
+                <h4>Contacto</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Ciudad de Guatemala / San Lucas</p>
+                <p><i class="fa-solid fa-phone"></i> +502 2222-3333</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 TechZone. Todos los derechos reservados.
+        </div>
+    </footer>
+
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

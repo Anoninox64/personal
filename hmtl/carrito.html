@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Carrito | TechZone</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="../hmtl/index.html" class="logo"><i class="fa-solid fa-microchip"></i> TECH<span>ZONE</span></a>
+            <nav class="main-nav">
+                <a href="../hmtl/index.html" class="nav-link">Inicio</a>
+                <a href="../hmtl/productos.html" class="nav-link">Productos</a>
+                <a href="../hmtl/armar-pc.html" class="nav-link">Arma tu PC</a>
+                <a href="../hmtl/contacto.html" class="nav-link">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container catalog-layout" style="margin-top: 30px;">
+        <div class="catalog-content">
+            <h2 class="section-title">Tu Carrito de Compras</h2>
+            
+            <div class="cart-items-list" style="display: flex; flex-direction: column; gap: 20px;">
+                <div class="product-card" style="flex-direction: row; padding: 15px; align-items: center; gap: 20px; flex-wrap: wrap;">
+                    <div class="product-image" style="height: 80px; width: 80px; font-size: 2rem; border-radius: 8px;">
+                        <i class="fa-solid fa-laptop"></i>
+                    </div>
+                    <div style="flex-grow: 1; min-width: 200px;">
+                        <span class="product-cat">Laptop</span>
+                        <h3 class="product-title" style="margin: 0;">Laptop Gamer Asus TUF</h3>
+                    </div>
+                    <div class="quantity-selector">
+                        <button class="qty-btn">-</button>
+                        <input type="number" value="1" class="qty-input">
+                        <button class="qty-btn">+</button>
+                    </div>
+                    <div>
+                        <p class="current-price" style="font-size: 1.2rem;">Q8,499</p>
+                    </div>
+                    <button class="btn-cart-add" style="background-color: #ef4444; color: white;"><i class="fa-solid fa-trash"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <aside class="filters-sidebar">
+            <div class="filter-box">
+                <h3>Resumen del Pedido</h3>
+            </div>
+            <div class="filter-box" style="display: flex; flex-direction: column; gap: 10px; font-size: 0.95rem; color: var(--text-secondary);">
+                <div style="display: flex; justify-content: space-between;">
+                    <span>Subtotal:</span><span style="color: white; font-weight: bold;">Q8,499.00</span>
+                </div>
+                <div style="display: flex; justify-content: space-between;">
+                    <span>Envío (Cargo Expreso):</span><span style="color: #22c55e; font-weight: bold;">Gratis</span>
+                </div>
+            </div>
+            <div class="filter-box">
+                <div style="display: flex; justify-content: space-between; font-size: 1.2rem; font-weight: 900; margin-bottom: 20px;">
+                    <span>Total:</span><span class="gradient-text">Q8,499.00</span>
+                </div>
+                <button class="btn-primary" style="width: 100%; border: none; cursor: pointer; text-align: center; display: block;">Proceder al Pago</button>
+                <a href="../hmtl/admin.html" class="see-all" style="display: block; text-align: center; margin-top: 15px;">← Seguir comprando</a>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="main-footer" style="margin-top: 60px;">
+        <div class="container text-center" style="text-align: center; font-size: 0.8rem;">
+            &copy; 2026 TechZone. Todos los derechos reservados.
+        </div>
+    </footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

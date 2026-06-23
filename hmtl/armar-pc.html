@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configurador de PC a la Medida | TechZone</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="../hmtl/index.html" class="logo"><i class="fa-solid fa-microchip"></i> TECH<span>ZONE</span></a>
+            <nav class="main-nav">
+
+                <a href="../hmtl/index.html" class="nav-link">Inicio</a>
+                <a href="../hmtl/productos.html" class="nav-link">Productos</a>
+                <a href="../hmtl/contacto.html" class="nav-link">Contacto</a>
+                <a href="../hmtl/armar-pc.html" class="nav-link active">Arma tu PC</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 40px 20px;">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <span class="tag">Asistente de Hardware</span>
+            <h1 class="hero-title" style="font-size: 2.5rem; margin-top: 10px;">Crea la PC de tus <span class="gradient-text">Sueños</span></h1>
+            <p style="color: var(--text-secondary);">Selecciona los componentes. Nuestro sistema verifica la compatibilidad de energía y sockets automáticamente.</p>
+        </div>
+
+        <div class="catalog-layout">
+            <div class="catalog-content" style="gap: 20px; display: flex; flex-direction: column;">
+                
+                <div class="product-card" style="flex-direction: row; padding: 20px; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;">
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div style="background: var(--bg-main); width: 50px; height: 50px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: var(--accent-cyan); border: 1px solid var(--border-color);">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <div>
+                            <h3 style="font-size: 1.1rem; margin: 0;">1. Procesador (CPU)</h3>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary);">No seleccionado</p>
+                        </div>
+                    </div>
+                    <button class="btn-secondary" style="padding: 8px 20px; font-size: 0.9rem;">Elegir CPU</button>
+                </div>
+
+                <div class="product-card" style="flex-direction: row; padding: 20px; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;">
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div style="background: var(--bg-main); width: 50px; height: 50px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: var(--accent-cyan); border: 1px solid var(--border-color);">
+                            <i class="fa-solid fa-id-card"></i>
+                        </div>
+                        <div>
+                            <h3 style="font-size: 1.1rem; margin: 0;">2. Tarjeta Madre (Motherboard)</h3>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary);">No seleccionado</p>
+                        </div>
+                    </div>
+                    <button class="btn-secondary" style="padding: 8px 20px; font-size: 0.9rem;">Elegir Placa</button>
+                </div>
+
+                <div class="product-card" style="flex-direction: row; padding: 20px; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;">
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div style="background: var(--bg-main); width: 50px; height: 50px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: var(--accent-cyan); border: 1px solid var(--border-color);">
+                            <i class="fa-solid fa-memory"></i>
+                        </div>
+                        <div>
+                            <h3 style="font-size: 1.1rem; margin: 0;">3. Memoria RAM</h3>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary);">No seleccionado</p>
+                        </div>
+                    </div>
+                    <button class="btn-secondary" style="padding: 8px 20px; font-size: 0.9rem;">Elegir RAM</button>
+                </div>
+
+            </div>
+
+            <aside class="filters-sidebar">
+                <h3>Tu Presupuesto</h3>
+                <div class="filter-box" style="margin-top: 15px;">
+                    <p style="font-size: 0.85rem; color: var(--text-secondary);">Componentes: <span style="color: white; float: right;">0 / 7</span></p>
+                    <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 10px;">Estimación de Watts: <span style="color: white; float: right;">0W</span></p>
+                </div>
+                <div style="margin-top: 20px;">
+                    <span style="font-size: 0.85rem; color: var(--text-secondary);">Precio Estimado:</span>
+                    <h2 class="price" style="font-size: 2rem; color: var(--accent-cyan); margin-bottom: 20px;">Q0.00</h2>
+                    <button class="btn-primary" style="width: 100%; border: none; opacity: 0.5; cursor: not-allowed;" disabled>Añadir todo al Carrito</button>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container text-center" style="text-align: center; font-size: 0.8rem;">
+            &copy; 2026 TechZone. Todos los derechos reservados.
+        </div>
+    </footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Control Avanzado | TechZone Admin</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="../hmtl/index.html" class="logo"><i class="fa-solid fa-user-gear"></i> TECH<span>ADMIN</span></a>
+            <nav class="main-nav">
+                <a href="../hmtl/index.html" class="nav-link">Ver Tienda</a>
+                <a href="../hmtl/productos.html" class="nav-link">Catálogo</a>
+                <a href="../hmtl/armar-pc.html" class="nav-link">Config. PC</a>
+                <a href="../hmtl/contacto.html" class="nav-link">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container catalog-layout" style="margin-top: 30px; gap: 30px; grid-template-columns: 1fr;">
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px;">
+            
+            <div class="filters-sidebar" style="width: 100%;">
+                <h3 id="form-title" style="color: var(--accent-cyan); margin-bottom: 20px;"><i class="fa-solid fa-box-open"></i> Gestor de Productos</h3>
+                
+                <form id="form-add-product" style="display: flex; flex-direction: column; gap: 15px;">
+                    <input type="hidden" id="prod-id">
+
+                    <div>
+                        <label style="font-size: 0.85rem; color: var(--text-secondary); display:block; margin-bottom: 5px;">Nombre del Dispositivo</label>
+                        <input type="text" id="prod-title" required style="width:100%; background: var(--bg-main); border: 1px solid var(--border-color); padding: 10px; border-radius: 6px; color: white; outline: none;">
+                    </div>
+
+                    <div style="display: flex; gap: 10px;">
+                        <div style="flex: 1;">
+                            <label style="font-size: 0.85rem; color: var(--text-secondary); display:block; margin-bottom: 5px;">Categoría</label>
+                            <select id="prod-cat" style="width:100%; background: var(--bg-main); border: 1px solid var(--border-color); padding: 10px; border-radius: 6px; color: white; outline: none; cursor: pointer;">
+                                </select>
+                        </div>
+                        <div style="flex: 1;">
+                            <label style="font-size: 0.85rem; color: var(--text-secondary); display:block; margin-bottom: 5px;">Estado de Disponibilidad</label>
+                            <select id="prod-stock" style="width:100%; background: var(--bg-main); border: 1px solid var(--border-color); padding: 10px; border-radius: 6px; color: white; outline: none; cursor: pointer;">
+                                <option value="true">En Stock</option>
+                                <option value="false">Agotado</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 10px;">
+                        <div style="flex: 1;">
+                            <label style="font-size: 0.85rem; color: var(--text-secondary); display:block; margin-bottom: 5px;">Precio Base de Lista (Q)</label>
+                            <input type="number" id="prod-price" required min="1" style="width:100%; background: var(--bg-main); border: 1px solid var(--border-color); padding: 10px; border-radius: 6px; color: white; outline: none;">
+                        </div>
+                        <div style="flex: 1;">
+                            <label style="font-size: 0.85rem; color: var(--text-secondary); display:block; margin-bottom: 5px;">Descuento Directo (%)</label>
+                            <input type="number" id="prod-discount" min="0" max="90" value="0" style="width:100%; background: var(--bg-main); border: 1px solid var(--border-color); padding: 10px; border-radius: 6px; color: white; outline: none;">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label style="font-size: 0.85rem; color: var(--text-secondary); display:block; margin-bottom: 5px;">Especificaciones Técnicas (Escribe una por línea)</label>
+                        <textarea id="prod-desc" required rows="4" style="width:100%; background: var(--bg-main); border: 1px solid var(--border-color); padding: 10px; border-radius: 6px; color: white; outline: none; resize: none; font-family: monospace;" placeholder="Ejemplo:&#10;Procesador Intel Core i7&#10;Memoria RAM de 16GB DDR5&#10;Gráficos Nvidia RTX 4060"></textarea>
+                    </div>
+
+                    <div style="display: flex; gap: 15px; align-items: center;">
+                        <label style="font-size: 0.9rem; color: white; cursor: pointer; display: flex; align-items: center; gap: 8px;">
+                            <input type="checkbox" id="prod-featured" style="accent-color: var(--accent-cyan); width: 16px; height: 16px;"> ¿Mostrar en Carrusel Destacado?
+                        </label>
+                    </div>
+
+                    <div style="display: flex; gap: 10px; margin-top: 5px;">
+                        <button type="submit" id="btn-submit-form" class="btn-primary" style="flex: 1; border:none; cursor:pointer; padding: 12px;">Guardar Cambios</button>
+                        <button type="button" id="btn-cancel-edit" class="btn-secondary" style="display: none; border-color: #ef4444; color: #ef4444; padding: 12px;">Cancelar Edición</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="filters-sidebar" style="width: 100%; display: flex; flex-direction: column; justify-content: space-between;">
+                <div>
+                    <h3 style="color: var(--accent-cyan); margin-bottom: 15px;"><i class="fa-solid fa-tags"></i> Panel de Categorías</h3>
+                    <form id="form-add-category" style="display: flex; gap: 10px; margin-bottom: 20px;">
+                        <input type="text" id="new-cat-name" required placeholder="Nueva Categoría (Ej: Periféricos)" style="flex: 1; background: var(--bg-main); border: 1px solid var(--border-color); padding: 10px; border-radius: 6px; color: white; outline: none;">
+                        <button type="submit" class="btn-primary" style="border: none; padding: 0 15px; cursor: pointer;"><i class="fa-solid fa-plus"></i></button>
+                    </form>
+                    
+                    <h4 style="color: white; margin-bottom: 10px; font-size: 0.9rem;">Categorías registradas:</h4>
+                    <div id="admin-categories-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px;">
+                        </div>
+                </div>
+
+                <div style="border-top: 1px solid var(--border-color); padding-top: 20px;">
+                    <h4 style="color: var(--text-secondary); margin-bottom: 10px;"><i class="fa-solid fa-bolt"></i> Modificación de Ofertas Express</h4>
+                    <p style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.4;">Para aplicar un descuento a un producto ya existente, búscalo abajo en la tabla y presiona el botón azul <i class="fa-solid fa-pen-to-square" style="color: var(--accent-cyan);"></i>. Podrás cambiar su porcentaje de rebaja o sumarle nuevos detalles técnicos al instante.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="catalog-content" style="width: 100%; margin-top: 10px; overflow-x: auto;">
+            <h2 class="section-title" style="margin-bottom: 15px;">Listado General de Productos</h2>
+            
+            <table class="specs-table" style="width: 100%; min-width: 800px;">
+                <thead>
+                    <tr style="background-color: rgba(30, 41, 59, 0.8); text-align: left;">
+                        <th style="padding: 12px 15px; color: var(--accent-cyan); width: 60px;">Tipo</th>
+                        <th style="padding: 12px 15px; color: var(--accent-cyan);">Descripción del Artículo</th>
+                        <th style="padding: 12px 15px; color: var(--accent-cyan); width: 140px;">Categoría</th>
+                        <th style="padding: 12px 15px; color: var(--accent-cyan); width: 140px;">Estructura de Precios</th>
+                        <th style="padding: 12px 15px; color: var(--accent-cyan); width: 100px;">Estado</th>
+                        <th style="padding: 12px 15px; color: var(--accent-cyan); text-align: center; width: 120px;">Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="table-products-body">
+                    </tbody>
+            </table>
+        </div>
+
+    </main>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
